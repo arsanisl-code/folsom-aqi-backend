@@ -1,0 +1,872 @@
+{
+  "generated_at": "2026-12-19T14:28:45.496390-08:00",
+  "data_freshness_minutes": 28,
+  "location": {
+    "name": "Folsom, CA",
+    "lat": 38.678,
+    "lon": -121.1761
+  },
+  "current": {
+    "aqi": 63,
+    "category": "Moderate",
+    "color": "#ffff00",
+    "primary_pollutant": "PM2.5",
+    "source": "Open-Meteo (Interpolated)",
+    "timestamp": "2026-12-19T14:28:45.496398-08:00"
+  },
+  "forecasts": {
+    "6h": {
+      "aqi": 65,
+      "ci_lo": 61,
+      "ci_hi": 69,
+      "category": "Moderate",
+      "color": "#ffff00",
+      "valid_at": "2026-12-19T20:28:45.087170-08:00"
+    },
+    "12h": {
+      "aqi": 65,
+      "ci_lo": 56,
+      "ci_hi": 74,
+      "category": "Moderate",
+      "color": "#ffff00",
+      "valid_at": "2026-12-20T02:28:45.137676-08:00"
+    },
+    "24h": {
+      "aqi": 63,
+      "ci_lo": 49,
+      "ci_hi": 77,
+      "category": "Moderate",
+      "color": "#ffff00",
+      "valid_at": "2026-12-20T14:28:45.187076-08:00"
+    },
+    "48h": {
+      "aqi": 51,
+      "ci_lo": 31,
+      "ci_hi": 70,
+      "category": "Moderate",
+      "color": "#ffff00",
+      "valid_at": "2026-12-21T14:28:45.281067-08:00"
+    }
+  },
+  "history_72h": [
+    {
+      "timestamp": "2026-12-16T15:00:00-08:00",
+      "actual_aqi": 71,
+      "forecast_6h": 71,
+      "forecast_aqi": 71,
+      "ci_lo": 64,
+      "ci_hi": 78,
+      "forecast_12h": 70,
+      "forecast_24h": 69,
+      "forecast_48h": 68
+    },
+    {
+      "timestamp": "2026-12-16T16:00:00-08:00",
+      "actual_aqi": 71,
+      "forecast_6h": 70,
+      "forecast_aqi": 70,
+      "ci_lo": 63,
+      "ci_hi": 77,
+      "forecast_12h": 67,
+      "forecast_24h": 64,
+      "forecast_48h": 66
+    },
+    {
+      "timestamp": "2026-12-16T17:00:00-08:00",
+      "actual_aqi": 72,
+      "forecast_6h": 71,
+      "forecast_aqi": 71,
+      "ci_lo": 64,
+      "ci_hi": 78,
+      "forecast_12h": 68,
+      "forecast_24h": 64,
+      "forecast_48h": 68
+    },
+    {
+      "timestamp": "2026-12-16T18:00:00-08:00",
+      "actual_aqi": 72,
+      "forecast_6h": 71,
+      "forecast_aqi": 71,
+      "ci_lo": 64,
+      "ci_hi": 78,
+      "forecast_12h": 68,
+      "forecast_24h": 66,
+      "forecast_48h": 66
+    },
+    {
+      "timestamp": "2026-12-16T19:00:00-08:00",
+      "actual_aqi": 73,
+      "forecast_6h": 72,
+      "forecast_aqi": 72,
+      "ci_lo": 65,
+      "ci_hi": 79,
+      "forecast_12h": 72,
+      "forecast_24h": 65,
+      "forecast_48h": 69
+    },
+    {
+      "timestamp": "2026-12-16T20:00:00-08:00",
+      "actual_aqi": 74,
+      "forecast_6h": 73,
+      "forecast_aqi": 73,
+      "ci_lo": 66,
+      "ci_hi": 80,
+      "forecast_12h": 76,
+      "forecast_24h": 68,
+      "forecast_48h": 72
+    },
+    {
+      "timestamp": "2026-12-16T21:00:00-08:00",
+      "actual_aqi": 75,
+      "forecast_6h": 74,
+      "forecast_aqi": 74,
+      "ci_lo": 67,
+      "ci_hi": 81,
+      "forecast_12h": 77,
+      "forecast_24h": 72,
+      "forecast_48h": 73
+    },
+    {
+      "timestamp": "2026-12-16T22:00:00-08:00",
+      "actual_aqi": 77,
+      "forecast_6h": 73,
+      "forecast_aqi": 73,
+      "ci_lo": 66,
+      "ci_hi": 80,
+      "forecast_12h": 77,
+      "forecast_24h": 71,
+      "forecast_48h": 72
+    },
+    {
+      "timestamp": "2026-12-16T23:00:00-08:00",
+      "actual_aqi": 78,
+      "forecast_6h": 74,
+      "forecast_aqi": 74,
+      "ci_lo": 67,
+      "ci_hi": 81,
+      "forecast_12h": 75,
+      "forecast_24h": 72,
+      "forecast_48h": 72
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00-08:00",
+      "actual_aqi": 79,
+      "forecast_6h": 75,
+      "forecast_aqi": 75,
+      "ci_lo": 68,
+      "ci_hi": 82,
+      "forecast_12h": 76,
+      "forecast_24h": 71,
+      "forecast_48h": 72
+    },
+    {
+      "timestamp": "2026-12-17T01:00:00-08:00",
+      "actual_aqi": 79,
+      "forecast_6h": 78,
+      "forecast_aqi": 78,
+      "ci_lo": 71,
+      "ci_hi": 85,
+      "forecast_12h": 78,
+      "forecast_24h": 73,
+      "forecast_48h": 72
+    },
+    {
+      "timestamp": "2026-12-17T02:00:00-08:00",
+      "actual_aqi": 79,
+      "forecast_6h": 79,
+      "forecast_aqi": 79,
+      "ci_lo": 72,
+      "ci_hi": 86,
+      "forecast_12h": 76,
+      "forecast_24h": 74,
+      "forecast_48h": 72
+    },
+    {
+      "timestamp": "2026-12-17T03:00:00-08:00",
+      "actual_aqi": 80,
+      "forecast_6h": 81,
+      "forecast_aqi": 81,
+      "ci_lo": 73,
+      "ci_hi": 89,
+      "forecast_12h": 77,
+      "forecast_24h": 73,
+      "forecast_48h": 70
+    },
+    {
+      "timestamp": "2026-12-17T04:00:00-08:00",
+      "actual_aqi": 80,
+      "forecast_6h": 84,
+      "forecast_aqi": 84,
+      "ci_lo": 76,
+      "ci_hi": 92,
+      "forecast_12h": 77,
+      "forecast_24h": 74,
+      "forecast_48h": 72
+    },
+    {
+      "timestamp": "2026-12-17T05:00:00-08:00",
+      "actual_aqi": 81,
+      "forecast_6h": 83,
+      "forecast_aqi": 83,
+      "ci_lo": 75,
+      "ci_hi": 91,
+      "forecast_12h": 78,
+      "forecast_24h": 77,
+      "forecast_48h": 73
+    },
+    {
+      "timestamp": "2026-12-17T06:00:00-08:00",
+      "actual_aqi": 82,
+      "forecast_6h": 83,
+      "forecast_aqi": 83,
+      "ci_lo": 75,
+      "ci_hi": 91,
+      "forecast_12h": 76,
+      "forecast_24h": 75,
+      "forecast_48h": 71
+    },
+    {
+      "timestamp": "2026-12-17T07:00:00-08:00",
+      "actual_aqi": 82,
+      "forecast_6h": 82,
+      "forecast_aqi": 82,
+      "ci_lo": 74,
+      "ci_hi": 90,
+      "forecast_12h": 80,
+      "forecast_24h": 78,
+      "forecast_48h": 71
+    },
+    {
+      "timestamp": "2026-12-17T08:00:00-08:00",
+      "actual_aqi": 82,
+      "forecast_6h": 81,
+      "forecast_aqi": 81,
+      "ci_lo": 73,
+      "ci_hi": 89,
+      "forecast_12h": 81,
+      "forecast_24h": 78,
+      "forecast_48h": 71
+    },
+    {
+      "timestamp": "2026-12-17T09:00:00-08:00",
+      "actual_aqi": 83,
+      "forecast_6h": 82,
+      "forecast_aqi": 82,
+      "ci_lo": 74,
+      "ci_hi": 90,
+      "forecast_12h": 83,
+      "forecast_24h": 79,
+      "forecast_48h": 72
+    },
+    {
+      "timestamp": "2026-12-17T10:00:00-08:00",
+      "actual_aqi": 82,
+      "forecast_6h": 84,
+      "forecast_aqi": 84,
+      "ci_lo": 76,
+      "ci_hi": 92,
+      "forecast_12h": 85,
+      "forecast_24h": 78,
+      "forecast_48h": 71
+    },
+    {
+      "timestamp": "2026-12-17T11:00:00-08:00",
+      "actual_aqi": 82,
+      "forecast_6h": 85,
+      "forecast_aqi": 85,
+      "ci_lo": 77,
+      "ci_hi": 93,
+      "forecast_12h": 85,
+      "forecast_24h": 75,
+      "forecast_48h": 69
+    },
+    {
+      "timestamp": "2026-12-17T12:00:00-08:00",
+      "actual_aqi": 82,
+      "forecast_6h": 86,
+      "forecast_aqi": 86,
+      "ci_lo": 78,
+      "ci_hi": 94,
+      "forecast_12h": 84,
+      "forecast_24h": 72,
+      "forecast_48h": 67
+    },
+    {
+      "timestamp": "2026-12-17T13:00:00-08:00",
+      "actual_aqi": 81,
+      "forecast_6h": 83,
+      "forecast_aqi": 83,
+      "ci_lo": 75,
+      "ci_hi": 91,
+      "forecast_12h": 81,
+      "forecast_24h": 72,
+      "forecast_48h": 66
+    },
+    {
+      "timestamp": "2026-12-17T14:00:00-08:00",
+      "actual_aqi": 81,
+      "forecast_6h": 82,
+      "forecast_aqi": 82,
+      "ci_lo": 74,
+      "ci_hi": 90,
+      "forecast_12h": 81,
+      "forecast_24h": 71,
+      "forecast_48h": 67
+    },
+    {
+      "timestamp": "2026-12-17T15:00:00-08:00",
+      "actual_aqi": 80,
+      "forecast_6h": 81,
+      "forecast_aqi": 81,
+      "ci_lo": 73,
+      "ci_hi": 89,
+      "forecast_12h": 83,
+      "forecast_24h": 73,
+      "forecast_48h": 66
+    },
+    {
+      "timestamp": "2026-12-17T16:00:00-08:00",
+      "actual_aqi": 80,
+      "forecast_6h": 79,
+      "forecast_aqi": 79,
+      "ci_lo": 72,
+      "ci_hi": 86,
+      "forecast_12h": 83,
+      "forecast_24h": 67,
+      "forecast_48h": 63
+    },
+    {
+      "timestamp": "2026-12-17T17:00:00-08:00",
+      "actual_aqi": 79,
+      "forecast_6h": 79,
+      "forecast_aqi": 79,
+      "ci_lo": 72,
+      "ci_hi": 86,
+      "forecast_12h": 84,
+      "forecast_24h": 69,
+      "forecast_48h": 62
+    },
+    {
+      "timestamp": "2026-12-17T18:00:00-08:00",
+      "actual_aqi": 79,
+      "forecast_6h": 79,
+      "forecast_aqi": 79,
+      "ci_lo": 72,
+      "ci_hi": 86,
+      "forecast_12h": 84,
+      "forecast_24h": 69,
+      "forecast_48h": 64
+    },
+    {
+      "timestamp": "2026-12-17T19:00:00-08:00",
+      "actual_aqi": 79,
+      "forecast_6h": 78,
+      "forecast_aqi": 78,
+      "ci_lo": 71,
+      "ci_hi": 85,
+      "forecast_12h": 82,
+      "forecast_24h": 71,
+      "forecast_48h": 64
+    },
+    {
+      "timestamp": "2026-12-17T20:00:00-08:00",
+      "actual_aqi": 78,
+      "forecast_6h": 77,
+      "forecast_aqi": 77,
+      "ci_lo": 70,
+      "ci_hi": 84,
+      "forecast_12h": 82,
+      "forecast_24h": 72,
+      "forecast_48h": 62
+    },
+    {
+      "timestamp": "2026-12-17T21:00:00-08:00",
+      "actual_aqi": 78,
+      "forecast_6h": 76,
+      "forecast_aqi": 76,
+      "ci_lo": 69,
+      "ci_hi": 83,
+      "forecast_12h": 82,
+      "forecast_24h": 76,
+      "forecast_48h": 64
+    },
+    {
+      "timestamp": "2026-12-17T22:00:00-08:00",
+      "actual_aqi": 77,
+      "forecast_6h": 76,
+      "forecast_aqi": 76,
+      "ci_lo": 69,
+      "ci_hi": 83,
+      "forecast_12h": 79,
+      "forecast_24h": 78,
+      "forecast_48h": 64
+    },
+    {
+      "timestamp": "2026-12-17T23:00:00-08:00",
+      "actual_aqi": 76,
+      "forecast_6h": 76,
+      "forecast_aqi": 76,
+      "ci_lo": 69,
+      "ci_hi": 83,
+      "forecast_12h": 78,
+      "forecast_24h": 77,
+      "forecast_48h": 64
+    },
+    {
+      "timestamp": "2026-12-18T00:00:00-08:00",
+      "actual_aqi": 75,
+      "forecast_6h": 75,
+      "forecast_aqi": 75,
+      "ci_lo": 68,
+      "ci_hi": 82,
+      "forecast_12h": 76,
+      "forecast_24h": 77,
+      "forecast_48h": 65
+    },
+    {
+      "timestamp": "2026-12-18T01:00:00-08:00",
+      "actual_aqi": 75,
+      "forecast_6h": 75,
+      "forecast_aqi": 75,
+      "ci_lo": 68,
+      "ci_hi": 82,
+      "forecast_12h": 74,
+      "forecast_24h": 76,
+      "forecast_48h": 65
+    },
+    {
+      "timestamp": "2026-12-18T02:00:00-08:00",
+      "actual_aqi": 75,
+      "forecast_6h": 73,
+      "forecast_aqi": 73,
+      "ci_lo": 66,
+      "ci_hi": 80,
+      "forecast_12h": 75,
+      "forecast_24h": 75,
+      "forecast_48h": 65
+    },
+    {
+      "timestamp": "2026-12-18T03:00:00-08:00",
+      "actual_aqi": 75,
+      "forecast_6h": 75,
+      "forecast_aqi": 75,
+      "ci_lo": 68,
+      "ci_hi": 82,
+      "forecast_12h": 72,
+      "forecast_24h": 77,
+      "forecast_48h": 65
+    },
+    {
+      "timestamp": "2026-12-18T04:00:00-08:00",
+      "actual_aqi": 74,
+      "forecast_6h": 73,
+      "forecast_aqi": 73,
+      "ci_lo": 66,
+      "ci_hi": 80,
+      "forecast_12h": 72,
+      "forecast_24h": 80,
+      "forecast_48h": 66
+    },
+    {
+      "timestamp": "2026-12-18T05:00:00-08:00",
+      "actual_aqi": 73,
+      "forecast_6h": 73,
+      "forecast_aqi": 73,
+      "ci_lo": 66,
+      "ci_hi": 80,
+      "forecast_12h": 74,
+      "forecast_24h": 83,
+      "forecast_48h": 70
+    },
+    {
+      "timestamp": "2026-12-18T06:00:00-08:00",
+      "actual_aqi": 72,
+      "forecast_6h": 72,
+      "forecast_aqi": 72,
+      "ci_lo": 65,
+      "ci_hi": 79,
+      "forecast_12h": 75,
+      "forecast_24h": 84,
+      "forecast_48h": 70
+    },
+    {
+      "timestamp": "2026-12-18T07:00:00-08:00",
+      "actual_aqi": 71,
+      "forecast_6h": 74,
+      "forecast_aqi": 74,
+      "ci_lo": 67,
+      "ci_hi": 81,
+      "forecast_12h": 76,
+      "forecast_24h": 83,
+      "forecast_48h": 71
+    },
+    {
+      "timestamp": "2026-12-18T08:00:00-08:00",
+      "actual_aqi": 70,
+      "forecast_6h": 74,
+      "forecast_aqi": 74,
+      "ci_lo": 67,
+      "ci_hi": 81,
+      "forecast_12h": 74,
+      "forecast_24h": 82,
+      "forecast_48h": 73
+    },
+    {
+      "timestamp": "2026-12-18T09:00:00-08:00",
+      "actual_aqi": 69,
+      "forecast_6h": 76,
+      "forecast_aqi": 76,
+      "ci_lo": 69,
+      "ci_hi": 83,
+      "forecast_12h": 77,
+      "forecast_24h": 83,
+      "forecast_48h": 74
+    },
+    {
+      "timestamp": "2026-12-18T10:00:00-08:00",
+      "actual_aqi": 68,
+      "forecast_6h": 72,
+      "forecast_aqi": 72,
+      "ci_lo": 65,
+      "ci_hi": 79,
+      "forecast_12h": 75,
+      "forecast_24h": 80,
+      "forecast_48h": 75
+    },
+    {
+      "timestamp": "2026-12-18T11:00:00-08:00",
+      "actual_aqi": 68,
+      "forecast_6h": 69,
+      "forecast_aqi": 69,
+      "ci_lo": 63,
+      "ci_hi": 75,
+      "forecast_12h": 74,
+      "forecast_24h": 78,
+      "forecast_48h": 75
+    },
+    {
+      "timestamp": "2026-12-18T12:00:00-08:00",
+      "actual_aqi": 68,
+      "forecast_6h": 68,
+      "forecast_aqi": 68,
+      "ci_lo": 62,
+      "ci_hi": 74,
+      "forecast_12h": 73,
+      "forecast_24h": 77,
+      "forecast_48h": 72
+    },
+    {
+      "timestamp": "2026-12-18T13:00:00-08:00",
+      "actual_aqi": 68,
+      "forecast_6h": 69,
+      "forecast_aqi": 69,
+      "ci_lo": 63,
+      "ci_hi": 75,
+      "forecast_12h": 75,
+      "forecast_24h": 79,
+      "forecast_48h": 73
+    },
+    {
+      "timestamp": "2026-12-18T14:00:00-08:00",
+      "actual_aqi": 69,
+      "forecast_6h": 69,
+      "forecast_aqi": 69,
+      "ci_lo": 63,
+      "ci_hi": 75,
+      "forecast_12h": 77,
+      "forecast_24h": 80,
+      "forecast_48h": 74
+    },
+    {
+      "timestamp": "2026-12-18T15:00:00-08:00",
+      "actual_aqi": 70,
+      "forecast_6h": 70,
+      "forecast_aqi": 70,
+      "ci_lo": 63,
+      "ci_hi": 77,
+      "forecast_12h": 78,
+      "forecast_24h": 79,
+      "forecast_48h": 74
+    },
+    {
+      "timestamp": "2026-12-18T16:00:00-08:00",
+      "actual_aqi": 70,
+      "forecast_6h": 69,
+      "forecast_aqi": 69,
+      "ci_lo": 63,
+      "ci_hi": 75,
+      "forecast_12h": 73,
+      "forecast_24h": 75,
+      "forecast_48h": 74
+    },
+    {
+      "timestamp": "2026-12-18T17:00:00-08:00",
+      "actual_aqi": 71,
+      "forecast_6h": 70,
+      "forecast_aqi": 70,
+      "ci_lo": 63,
+      "ci_hi": 77,
+      "forecast_12h": 72,
+      "forecast_24h": 77,
+      "forecast_48h": 73
+    },
+    {
+      "timestamp": "2026-12-18T18:00:00-08:00",
+      "actual_aqi": 72,
+      "forecast_6h": 71,
+      "forecast_aqi": 71,
+      "ci_lo": 64,
+      "ci_hi": 78,
+      "forecast_12h": 70,
+      "forecast_24h": 79,
+      "forecast_48h": 74
+    },
+    {
+      "timestamp": "2026-12-18T19:00:00-08:00",
+      "actual_aqi": 72,
+      "forecast_6h": 72,
+      "forecast_aqi": 72,
+      "ci_lo": 65,
+      "ci_hi": 79,
+      "forecast_12h": 72,
+      "forecast_24h": 81,
+      "forecast_48h": 74
+    },
+    {
+      "timestamp": "2026-12-18T20:00:00-08:00",
+      "actual_aqi": 73,
+      "forecast_6h": 73,
+      "forecast_aqi": 73,
+      "ci_lo": 66,
+      "ci_hi": 80,
+      "forecast_12h": 72,
+      "forecast_24h": 80,
+      "forecast_48h": 78
+    },
+    {
+      "timestamp": "2026-12-18T21:00:00-08:00",
+      "actual_aqi": 73,
+      "forecast_6h": 74,
+      "forecast_aqi": 74,
+      "ci_lo": 67,
+      "ci_hi": 81,
+      "forecast_12h": 71,
+      "forecast_24h": 82,
+      "forecast_48h": 78
+    },
+    {
+      "timestamp": "2026-12-18T22:00:00-08:00",
+      "actual_aqi": 74,
+      "forecast_6h": 75,
+      "forecast_aqi": 75,
+      "ci_lo": 68,
+      "ci_hi": 82,
+      "forecast_12h": 70,
+      "forecast_24h": 80,
+      "forecast_48h": 78
+    },
+    {
+      "timestamp": "2026-12-18T23:00:00-08:00",
+      "actual_aqi": 75,
+      "forecast_6h": 75,
+      "forecast_aqi": 75,
+      "ci_lo": 68,
+      "ci_hi": 82,
+      "forecast_12h": 69,
+      "forecast_24h": 76,
+      "forecast_48h": 76
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00-08:00",
+      "actual_aqi": 76,
+      "forecast_6h": 76,
+      "forecast_aqi": 76,
+      "ci_lo": 69,
+      "ci_hi": 83,
+      "forecast_12h": 69,
+      "forecast_24h": 74,
+      "forecast_48h": 78
+    },
+    {
+      "timestamp": "2026-12-19T01:00:00-08:00",
+      "actual_aqi": 76,
+      "forecast_6h": 74,
+      "forecast_aqi": 74,
+      "ci_lo": 67,
+      "ci_hi": 81,
+      "forecast_12h": 71,
+      "forecast_24h": 74,
+      "forecast_48h": 78
+    },
+    {
+      "timestamp": "2026-12-19T02:00:00-08:00",
+      "actual_aqi": 77,
+      "forecast_6h": 76,
+      "forecast_aqi": 76,
+      "ci_lo": 69,
+      "ci_hi": 83,
+      "forecast_12h": 74,
+      "forecast_24h": 74,
+      "forecast_48h": 76
+    },
+    {
+      "timestamp": "2026-12-19T03:00:00-08:00",
+      "actual_aqi": 77,
+      "forecast_6h": 76,
+      "forecast_aqi": 76,
+      "ci_lo": 69,
+      "ci_hi": 83,
+      "forecast_12h": 75,
+      "forecast_24h": 75,
+      "forecast_48h": 77
+    },
+    {
+      "timestamp": "2026-12-19T04:00:00-08:00",
+      "actual_aqi": 77,
+      "forecast_6h": 77,
+      "forecast_aqi": 77,
+      "ci_lo": 70,
+      "ci_hi": 84,
+      "forecast_12h": 77,
+      "forecast_24h": 77,
+      "forecast_48h": 81
+    },
+    {
+      "timestamp": "2026-12-19T05:00:00-08:00",
+      "actual_aqi": 78,
+      "forecast_6h": 79,
+      "forecast_aqi": 79,
+      "ci_lo": 72,
+      "ci_hi": 86,
+      "forecast_12h": 77,
+      "forecast_24h": 78,
+      "forecast_48h": 82
+    },
+    {
+      "timestamp": "2026-12-19T06:00:00-08:00",
+      "actual_aqi": 79,
+      "forecast_6h": 80,
+      "forecast_aqi": 80,
+      "ci_lo": 72,
+      "ci_hi": 88,
+      "forecast_12h": 77,
+      "forecast_24h": 76,
+      "forecast_48h": 83
+    },
+    {
+      "timestamp": "2026-12-19T07:00:00-08:00",
+      "actual_aqi": 80,
+      "forecast_6h": 79,
+      "forecast_aqi": 79,
+      "ci_lo": 72,
+      "ci_hi": 86,
+      "forecast_12h": 76,
+      "forecast_24h": 79,
+      "forecast_48h": 83
+    },
+    {
+      "timestamp": "2026-12-19T08:00:00-08:00",
+      "actual_aqi": 80,
+      "forecast_6h": 80,
+      "forecast_aqi": 80,
+      "ci_lo": 72,
+      "ci_hi": 88,
+      "forecast_12h": 79,
+      "forecast_24h": 79,
+      "forecast_48h": 83
+    },
+    {
+      "timestamp": "2026-12-19T09:00:00-08:00",
+      "actual_aqi": 81,
+      "forecast_6h": 80,
+      "forecast_aqi": 80,
+      "ci_lo": 72,
+      "ci_hi": 88,
+      "forecast_12h": 76,
+      "forecast_24h": 77,
+      "forecast_48h": 82
+    },
+    {
+      "timestamp": "2026-12-19T10:00:00-08:00",
+      "actual_aqi": 82,
+      "forecast_6h": 81,
+      "forecast_aqi": 81,
+      "ci_lo": 73,
+      "ci_hi": 89,
+      "forecast_12h": 79,
+      "forecast_24h": 76,
+      "forecast_48h": 81
+    },
+    {
+      "timestamp": "2026-12-19T11:00:00-08:00",
+      "actual_aqi": 83,
+      "forecast_6h": 82,
+      "forecast_aqi": 82,
+      "ci_lo": 74,
+      "ci_hi": 90,
+      "forecast_12h": 79,
+      "forecast_24h": 74,
+      "forecast_48h": 78
+    },
+    {
+      "timestamp": "2026-12-19T12:00:00-08:00",
+      "actual_aqi": 83,
+      "forecast_6h": 84,
+      "forecast_aqi": 84,
+      "ci_lo": 76,
+      "ci_hi": 92,
+      "forecast_12h": 80,
+      "forecast_24h": 75,
+      "forecast_48h": 79
+    },
+    {
+      "timestamp": "2026-12-19T13:00:00-08:00",
+      "actual_aqi": 83,
+      "forecast_6h": 84,
+      "forecast_aqi": 84,
+      "ci_lo": 76,
+      "ci_hi": 92,
+      "forecast_12h": 79,
+      "forecast_24h": 75,
+      "forecast_48h": 78
+    },
+    {
+      "timestamp": "2026-12-19T14:00:00-08:00",
+      "actual_aqi": 83,
+      "forecast_6h": 83,
+      "forecast_aqi": 83,
+      "ci_lo": 75,
+      "ci_hi": 91,
+      "forecast_12h": 81,
+      "forecast_24h": 74,
+      "forecast_48h": 78
+    }
+  ],
+  "ai_summary": "Currently, Folsom's air quality is rated as Moderate with an AQI of 63, meaning air quality is acceptable but people who are unusually sensitive to air pollution should consider limiting prolonged outdoor exertion. Over the next 48 hours, air quality is expected to remain in the Moderate range, with a slight improvement anticipated by late tomorrow afternoon. For today, it's generally advisable for everyone to enjoy outdoor activities, though sensitive individuals may wish to be more mindful of their exposure.",
+  "model_version": "Folsom-AQI-Navigator-V12",
+  "model_metadata": {
+    "architecture": "V11 Feature-Diversity Ensemble (LGBM-Full + XGB + LGBM-Physics + NNLS-Bias)",
+    "horizons": [
+      {
+        "horizon_h": 6,
+        "val_mae": 2.072,
+        "val_r2": 0.945
+      },
+      {
+        "horizon_h": 12,
+        "val_mae": 4.619,
+        "val_r2": 0.7253
+      },
+      {
+        "horizon_h": 24,
+        "val_mae": 6.966,
+        "val_r2": 0.4986
+      },
+      {
+        "horizon_h": 48,
+        "val_mae": 9.266,
+        "val_r2": 0.1159
+      }
+    ]
+  }
+}
